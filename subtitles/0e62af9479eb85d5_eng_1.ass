@@ -1,0 +1,93 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,106,385,112)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H2015E6&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,112,385,118)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H2E30EA&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,118,385,124)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H3B4AEE&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,124,385,130)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H4865F1&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,130,385,136)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H5680F5&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,233,491,239)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H1A10DF&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,239,491,245)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H2626E3&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,245,491,251)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H323DE8&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,251,491,257)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H3E53EC&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,257,491,263)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H4A6AF1&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,263,491,269)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H5680F5&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:27.79,0:02:36.59,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an7\fs17\3c&HCBCBCE&\shad0\blur2\bor1}Serious Crimes: Severe Beating\N\N Do not defy the lord.\N Do not speak ill of the lord.\N Do not speak of the lord to others.\N\N Light Crimes: Acute Whipping\N\N Do not disturb the town's peace.\N Do not fight among yourselves.\N Do not leave the home after 8 at night.
+Dialogue: 0,0:08:49.20,0:08:53.80,sign_TimesNewRoman,Sign,0000,0000,0000,,{\c&H7C31E9&\3c&HFFFFFF&\shad0\blur1\bord3\fs15\fad(1603,1)\an8\pos(321.143,72.429)}Manor of Loulugart, Lord of Akalina
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HF0E6BC&\pos(57,83)}First Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\pos(177,80)\shad0\c&H418ED3&}Second Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HBEC6F7&\pos(325,77)}Third Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HCDCE78&\pos(53,215)}Fourth Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HABFFF7&\pos(188,212)}Fifth Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HF5D7C9&\pos(323,200)}Sixth Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&H86F9BC&\pos(468,195)}Seventh Holy Sword
+Dialogue: 0,0:09:55.07,0:10:00.00,sign_Arial,Eyecatch 1,0000,0000,0000,,{\fs8\an7\3c&H3A2619&\shad0\bord4\fad(1025,1)\pos(452,126)}The legendary divine treasure said\N to have been wielded by the Hero who\Nsealed away the Demon Queen long ago.\NThe seven spirit stones embedded in\N the sword's guard contain the sealed souls\N of great spirits.
+Dialogue: 0,0:09:56.74,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 BotRM,0000,0000,0000,,{\an1\i1\c&H7B0404&\3c&HE0C8BC&\shad0\fs19\bord3\blur4\fsp2\pos(373,285)\fad(603,1)}Lustnoir
+Dialogue: 0,0:09:56.78,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 TopR,0000,0000,0000,,{\an1\i1\c&H55C6FF&\3c&HA79387&\shad0\fs19\bord3\blur4\pos(345,142.572)\fad(603,1)}Envyndine
+Dialogue: 0,0:09:56.83,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 BotL,0000,0000,0000,,{\an1\i1\c&H386898&\3c&HFFFFFF&\shad0\fs19\bord3\blur4\pos(100,285)\fad(603,1)}Slothgnome
+Dialogue: 0,0:09:57.03,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 BotLM,0000,0000,0000,,{\an1\i1\c&H13FF66&\3c&HFFFFFF&\shad0\fs19\bord3\blur4\pos(226,267)\fsp1\fad(603,1)}Glutsylph
+Dialogue: 0,0:09:57.16,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 TopM,0000,0000,0000,,{\an1\i1\c&H418ED3&\3c&H3062C6&\shad0\fs19\bord3\blur4\pos(225,143.572)\fsp2\fad(603,1)}Dragwrath
+Dialogue: 0,0:09:57.20,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 BotR,0000,0000,0000,,{\an1\i1\c&H49C49C&\3c&H5E5571&\shad0\fs19\bord3\blur4\fsp2\pos(505,279)\fad(603,1)}Solpride
+Dialogue: 0,0:09:57.53,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 TopL,0000,0000,0000,,{\an1\i1\c&HCB7948&\3c&HF4ADB3&\shad0\fs19\bord3\blur4\fsp1\pos(105,125.572)\fad(603,1)}Ungreed
+Dialogue: 0,0:10:02.00,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H856E4B&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(451.8,190)}Birthday
+Dialogue: 0,0:10:02.29,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HAC735F&\fs13\fad(1151,1)\blur2\an4\pos(500.8,206.4)}September 16th
+Dialogue: 0,0:10:02.33,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H856E4B&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(441.4,226.6)}Special Skills
+Dialogue: 0,0:10:02.58,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HAC735F&\fs8\fad(1151,1)\blur2\an7\fscx75\pos(538.6,238.2)}Cooking,\Ntalking to animals
+Dialogue: 0,0:10:02.66,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H856E4B&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(438.6,264.2)}Hobbies
+Dialogue: 0,0:10:02.71,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HAC735F&\fs8\fad(1151,1)\blur2\an7\pos(496.4,264.6)}Weapon maintenance,\N gazing at Princess Teltina
+Dialogue: 0,0:10:02.96,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HB44030&\fs15\fad(305,1)\blur2\pos(483,153)\fsp6}Lowji Mist
+Dialogue: 0,0:10:05.94,0:10:11.03,sign_TimesNewRoman,Sign,0000,0000,0000,,{\i1\an1\fs10\c&HE6E0DF&\bord2\fad(351,522)\fsp.4\pos(343.143,284.571)}The Bond-Severing Blade
+Dialogue: 1,0:11:57.68,0:12:00.45,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\pos(320,75.429)\i1\c&H386898&\3c&HFFFFFF&\shad0\fad(200,1)}Fourth Holy Sword
+Dialogue: 0,0:11:57.68,0:12:00.45,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\pos(320,75.429)\i1\c&H386898&\3c&HE6F735&\shad2\4c&HE6F735&\bord3\blur4\fad(200,1)}Fourth Holy Sword
+Dialogue: 1,0:11:58.26,0:12:00.45,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an2\i1\c&H386898&\3c&HFFFFFF&\shad0\pos(328,192.572)\fs40\fsp6}Slothgnome
+Dialogue: 0,0:11:58.26,0:12:00.45,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an2\i1\c&H386898&\3c&HE6F735&\shad2\4c&HE6F735&\bord3\blur4\pos(328,192.572)\fs40\fsp6}Slothgnome
+Dialogue: 1,0:12:09.56,0:12:11.79,main,Sign,0000,0000,0000,,{\an8\i1\c&H43C2FF&\3c&HFFFFFF&\shad0\fad(200,1)\pos(317.143,68.572)}Fifth Holy Sword
+Dialogue: 0,0:12:09.56,0:12:11.79,main,Sign,0000,0000,0000,,{\an8\i1\c&H43C2FF&\3c&HA79387&\shad0\fad(200,1)\pos(317.143,68.572)\bord3\blur4}Fifth Holy Sword
+Dialogue: 1,0:12:09.56,0:12:11.79,main,Sign,0000,0000,0000,,{\an2\i1\c&H13FF66&\3c&HFFFFFF&\shad0\pos(328,192.572)\fs40\fsp6}Glutsylph
+Dialogue: 0,0:12:09.56,0:12:11.79,main,Sign,0000,0000,0000,,{\an2\i1\c&H13FF66&\3c&HA79387&\shad0\pos(328,192.572)\fs40\fsp6\bord3\blur4}Glutsylph
+Dialogue: 1,0:12:21.08,0:12:23.81,main,Sign,0000,0000,0000,,{\an8\i1\c&H8255FF&\3c&HFFFFFF&\shad0\fad(200,1)\pos(316,66.286)}Third Holy Sword
+Dialogue: 0,0:12:21.08,0:12:23.81,main,Sign,0000,0000,0000,,{\an8\i1\c&H8255FF&\3c&HFFFFFF&\shad0\fad(200,1)\pos(316,66.286)\3c&HA79387&\shad0\bord3\blur4}Third Holy Sword
+Dialogue: 1,0:12:21.55,0:12:23.81,main,Sign,0000,0000,0000,,{\an2\i1\c&H55C6FF&\3c&HFFFFFF&\shad0\pos(328,192.572)\fs40\fsp6}En{\c&H50D7FF&}vyndine
+Dialogue: 0,0:12:21.55,0:12:23.81,main,Sign,0000,0000,0000,,{\an2\i1\c&H55C6FF&\3c&HA79387&\shad0\pos(328,192.572)\fs40\fsp6\bord3\blur4}Envyndine
+Dialogue: 0,0:13:03.91,0:13:06.31,sign_TimesNewRoman,Sign,0000,0000,0000,,{\c&HFFFFFF&\3c&HE6B074&\shad0\fs15\pos(340,159)\fade(700,700)}years ago
+
+ 

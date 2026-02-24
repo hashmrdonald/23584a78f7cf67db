@@ -1,0 +1,437 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.33,0:00:08.00,main,Loulugart,0000,0000,0000,,This smoke...
+Dialogue: 0,0:00:09.13,0:00:11.92,main,Loulugart,0000,0000,0000,,I see they're at it again.
+Dialogue: 0,0:00:14.13,0:00:16.25,main,Togo,0000,0000,0000,,Thanks! You really saved me.
+Dialogue: 0,0:00:16.73,0:00:19.89,main,Grossa,0000,0000,0000,,This is why I told you \Nto steer clear of the lord.
+Dialogue: 0,0:00:19.89,0:00:21.81,main,Togo,0000,0000,0000,,Where are we?
+Dialogue: 0,0:00:21.81,0:00:26.43,main,Grossa,0000,0000,0000,,The headquarters of the resistance \Nthat's trying to liberate the town.
+Dialogue: 0,0:00:27.31,0:00:29.97,main,Grossa,0000,0000,0000,,I'm Grossa, the leader here.
+Dialogue: 0,0:00:30.30,0:00:35.13,main,Teltina,0000,0000,0000,,A resistance group? Won't you \Nincur the lord's punishment?
+Dialogue: 0,0:00:35.13,0:00:37.64,main,Grossa,0000,0000,0000,,His mana only affects the town.
+Dialogue: 0,0:00:38.46,0:00:43.25,main,Grossa,0000,0000,0000,,We're outside of it, so he can't sense us.
+Dialogue: 0,0:00:43.25,0:00:48.10,main,Grossa,0000,0000,0000,,So, why'd you people try to fight him anyway?
+Dialogue: 0,0:00:51.50,0:00:53.49,main,Grossa,0000,0000,0000,,Retrieving the mana seed, huh...
+Dialogue: 0,0:00:54.00,0:00:57.92,main,Grossa,0000,0000,0000,,In that case, you've got our full cooperation.
+Dialogue: 0,0:00:57.92,0:00:59.49,main,Grossa,0000,0000,0000,,You can use our base however you want.
+Dialogue: 0,0:00:59.49,0:01:00.71,main,Togo,0000,0000,0000,,Really?!
+Dialogue: 0,0:01:02.18,0:01:06.30,main,Grossa,0000,0000,0000,,We weren't able to stop him before.
+Dialogue: 0,0:01:06.30,0:01:08.57,main,Lowji,0000,0000,0000,,Why bother trying?
+Dialogue: 0,0:01:09.16,0:01:14.01,main,Lowji,0000,0000,0000,,Instead of defying that dangerous madman, \Nyou could just move to another town.
+Dialogue: 0,0:01:14.37,0:01:18.87,main,Grossa,0000,0000,0000,,True, and there were plenty of people \Nwho did just that.
+Dialogue: 0,0:01:19.71,0:01:23.79,main,Grossa,0000,0000,0000,,But the rest of us... we love this town.
+Dialogue: 0,0:01:24.86,0:01:28.62,main,Grossa,0000,0000,0000,,The way it's still so busy, \Neven after the sun sets...
+Dialogue: 0,0:01:28.62,0:01:33.37,main,Grossa,0000,0000,0000,,The way you're unlikely to run into \Nthe same people twice in one day...
+Dialogue: 0,0:01:33.37,0:01:35.66,main,Grossa,0000,0000,0000,,We love how lively it is.
+Dialogue: 0,0:01:35.66,0:01:41.05,main,Grossa,0000,0000,0000,,Which is why we want to \Nmake it lively again. Our home.
+Dialogue: 0,0:01:42.10,0:01:45.42,main,Grossa,0000,0000,0000,,Do you folks not have a place like that?
+Dialogue: 0,0:01:50.13,0:01:53.13,main,Togo,0000,0000,0000,,Not being able to return home is pretty sad.
+Dialogue: 0,0:01:55.27,0:01:57.34,main,Togo,0000,0000,0000,,I get how you feel!
+Dialogue: 0,0:01:57.34,0:02:00.98,main,Togo,0000,0000,0000,,We're going to help you get your town back!
+Dialogue: 0,0:02:01.94,0:02:04.81,italics,Narrator,0000,0000,0000,,"The Red Ranger and the Blades of Bonds".
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,106,385,112)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H2015E6&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,112,385,118)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H2E30EA&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,118,385,124)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H3B4AEE&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,124,385,130)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H4865F1&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(268,130,385,136)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H5680F5&}Episode 04
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,233,491,239)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H1A10DF&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,239,491,245)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H2626E3&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,245,491,251)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H323DE8&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,251,491,257)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H3E53EC&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,257,491,263)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H4A6AF1&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:02.14,0:02:05.98,sign_ArialBlack,,0000,0000,0000,,{\clip(151,263,491,269)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H5680F5&}The Red Ranger and the Blades of Bonds
+Dialogue: 0,0:02:07.25,0:02:10.90,main,Yihdra,0000,0000,0000,,The question is, how do we approach this?
+Dialogue: 0,0:02:11.34,0:02:13.27,main,Yihdra,0000,0000,0000,,This Privilege Spell...
+Dialogue: 0,0:02:14.03,0:02:19.07,main,Yihdra,0000,0000,0000,,Even accounting for unfamiliarity, \NI wasn't expecting Red to struggle like that.
+Dialogue: 0,0:02:19.07,0:02:20.61,main,Togo,0000,0000,0000,,I got nothing.
+Dialogue: 0,0:02:20.61,0:02:23.62,main,Lowji,0000,0000,0000,,It was quite the pleasant sight, \NAsagaki Togo!
+Dialogue: 0,0:02:23.62,0:02:26.74,main,Teltina,0000,0000,0000,,Lowji, being honest \Nisn't always a good thing.
+Dialogue: 0,0:02:26.74,0:02:28.04,main,Lowji,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:02:27.79,0:02:36.59,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an7\fs17\3c&HCBCBCE&\shad0\blur2\bor1}Serious Crimes: Severe Beating\N\N Do not defy the lord.\N Do not speak ill of the lord.\N Do not speak of the lord to others.\N\N Light Crimes: Acute Whipping\N\N Do not disturb the town's peace.\N Do not fight among yourselves.\N Do not leave the home after 8 at night.
+Dialogue: 0,0:02:28.63,0:02:32.58,main,Yihdra,0000,0000,0000,,This is a list of confirmed rules that \Nthe resistance has managed to put together.
+Dialogue: 0,0:02:32.58,0:02:36.84,main,Yihdra,0000,0000,0000,,Breaking any of these will immediately \Nsummon punishment from a blind spot.
+Dialogue: 0,0:02:36.84,0:02:40.99,main,Togo,0000,0000,0000,,How about we snipe him from outside \Nof the town with Kizuna Kaiser?
+Dialogue: 0,0:02:41.79,0:02:45.16,main,Yihdra,0000,0000,0000,,With the firepower that thing has, \Nit'd wipe out the town!
+Dialogue: 0,0:02:46.20,0:02:48.80,main,Yihdra,0000,0000,0000,,The lord's manor is in the center of town.
+Dialogue: 0,0:02:49.32,0:02:51.84,main,Yihdra,0000,0000,0000,,Outside the range of most attacks \Nwe could mount from here.
+Dialogue: 0,0:02:51.84,0:02:55.42,main,Yihdra,0000,0000,0000,,His spell remains active \Nwhen he's sleeping, so...
+Dialogue: 0,0:02:55.42,0:02:58.74,main,Teltina,0000,0000,0000,,That rules out attacking while he's in bed.
+Dialogue: 0,0:02:58.74,0:03:02.39,main,Togo,0000,0000,0000,,What if we make a raid in Kizuna Kaiser?
+Dialogue: 0,0:03:02.39,0:03:04.34,main,Yihdra,0000,0000,0000,,That would flatten the town!
+Dialogue: 0,0:03:05.48,0:03:08.76,main,Yihdra,0000,0000,0000,,Honestly, there's one solution \Nthat comes to mind
+Dialogue: 0,0:03:08.76,0:03:13.02,main,Yihdra,0000,0000,0000,,that's both the simplest solution \Nwhile also being the hardest to pull off.
+Dialogue: 0,0:03:14.63,0:03:16.99,main,Yihdra,0000,0000,0000,,You just have to do this!
+Dialogue: 0,0:03:17.80,0:03:22.74,main,Teltina,0000,0000,0000,,I see! This way they can fight \Nwhile covering each other's blind spots!
+Dialogue: 0,0:03:23.25,0:03:26.14,main,Yihdra,0000,0000,0000,,Unfortunately, it's not quite that simple.
+Dialogue: 0,0:03:26.63,0:03:31.20,main,Lowji,0000,0000,0000,,You dare suggest I entrust \Nmy back to this imbecile?!
+Dialogue: 0,0:03:31.20,0:03:34.28,main,Yihdra,0000,0000,0000,,Problem one: Lowji hates it.
+Dialogue: 0,0:03:34.84,0:03:38.38,main,Red,0000,0000,0000,,Burning brightly, the warrior \Nof feverish friendship!
+Dialogue: 0,0:03:38.85,0:03:40.60,main,Red,0000,0000,0000,,Kizuna Red!
+Dialogue: 0,0:03:40.99,0:03:42.26,main,Lowji,0000,0000,0000,,Hot!
+Dialogue: 0,0:03:43.22,0:03:46.75,main,Yihdra,0000,0000,0000,,Problem two: Lowji gets blown up.
+Dialogue: 0,0:03:48.65,0:03:51.57,main,Lowji,0000,0000,0000,,You just stepped on my foot, \Ndidn't you, Asagaki Togo?!
+Dialogue: 0,0:03:51.57,0:03:53.04,main,Red,0000,0000,0000,,It wasn't me, man!
+Dialogue: 0,0:03:53.04,0:03:55.21,main,Lowji,0000,0000,0000,,Who else could it have been, then?!
+Dialogue: 0,0:03:55.74,0:03:59.05,main,Yihdra,0000,0000,0000,,Problem three: They're honestly \Njust a terrible team.
+Dialogue: 0,0:03:59.85,0:04:02.76,main,Yihdra,0000,0000,0000,,Would it kill you two to try a little harder?
+Dialogue: 0,0:04:02.76,0:04:05.49,main,Both,0000,0000,0000,,{\i1}I'm{\i0} trying! {\i1}He's{\i0} the problem!
+Dialogue: 0,0:04:05.49,0:04:07.02,main,Yihdra,0000,0000,0000,,There, that's the spirit!
+Dialogue: 0,0:04:07.93,0:04:09.39,main,Teltina,0000,0000,0000,,Lowji.
+Dialogue: 0,0:04:09.39,0:04:12.54,main,Teltina,0000,0000,0000,,You're the older one, by a slight bit,
+Dialogue: 0,0:04:12.54,0:04:15.36,main,Teltina,0000,0000,0000,,so can't you accommodate Mister Red?
+Dialogue: 0,0:04:15.36,0:04:16.53,italics,Yihdra,0000,0000,0000,,Is she the mom here?
+Dialogue: 0,0:04:16.87,0:04:18.42,main,Lowji,0000,0000,0000,,But Princess Teltina...
+Dialogue: 0,0:04:18.91,0:04:22.02,main,Teltina,0000,0000,0000,,If you're able to work together properly...
+Dialogue: 0,0:04:22.33,0:04:24.37,main,Teltina,0000,0000,0000,,I'll clean your ear with your head in my lap.
+Dialogue: 0,0:04:27.01,0:04:28.59,main,Lowji,0000,0000,0000,,Let's do this, Asagaki Togo!
+Dialogue: 0,0:04:28.59,0:04:30.48,main,Red,0000,0000,0000,,Hey, great that you're feeling motivated!
+Dialogue: 0,0:04:30.48,0:04:32.26,main,Lowji,0000,0000,0000,,Match my movements!
+Dialogue: 0,0:04:32.26,0:04:33.30,main,Red,0000,0000,0000,,Got it!
+Dialogue: 0,0:04:33.30,0:04:34.53,main,Teltina,0000,0000,0000,,Oh, my.
+Dialogue: 0,0:04:40.67,0:04:45.78,main,Yihdra,0000,0000,0000,,Princess Teltina and Lowji... \Nwhat exactly is their relationship?
+Dialogue: 0,0:04:46.77,0:04:50.31,main,Teltina,0000,0000,0000,,I'm curious about your relationship \Nwith Mister Red, too!
+Dialogue: 0,0:04:50.31,0:04:51.90,main,Yihdra,0000,0000,0000,,Princess Teltina?!
+Dialogue: 0,0:04:53.27,0:04:57.32,main,Teltina,0000,0000,0000,,I've never bathed with someone\Nmy own age before.
+Dialogue: 0,0:04:57.88,0:05:00.07,main,Yihdra,0000,0000,0000,,N-Neither have I.
+Dialogue: 0,0:05:00.68,0:05:03.53,italics,Yihdra,0000,0000,0000,,Huh. I guess we're the same age.
+Dialogue: 0,0:05:04.73,0:05:06.30,main,Yihdra,0000,0000,0000,,She's beautiful...
+Dialogue: 0,0:05:07.01,0:05:08.40,main,Teltina,0000,0000,0000,,Is something the matter?
+Dialogue: 0,0:05:09.00,0:05:13.43,main,Yihdra,0000,0000,0000,,No, I was just thinking about how different \Nwe are, despite being the same age.
+Dialogue: 0,0:05:13.43,0:05:16.21,main,Teltina,0000,0000,0000,,I could say the same thing.
+Dialogue: 0,0:05:16.21,0:05:18.35,main,Kizuna Brace,0000,0000,0000,,Very good!
+Dialogue: 0,0:05:19.15,0:05:23.35,main,Yihdra,0000,0000,0000,,Why did you turn to me, Princess Teltina?
+Dialogue: 0,0:05:23.35,0:05:25.17,main,Teltina,0000,0000,0000,,Well, you see...
+Dialogue: 0,0:05:25.56,0:05:30.01,main,Teltina,0000,0000,0000,,To be honest, I've wanted to \Nspeak with you for a while now.
+Dialogue: 0,0:05:30.01,0:05:30.98,main,Yihdra,0000,0000,0000,,With me?
+Dialogue: 0,0:05:31.34,0:05:35.44,main,Teltina,0000,0000,0000,,Even after the former head \Nof your household passed away,
+Dialogue: 0,0:05:35.44,0:05:38.87,main,Teltina,0000,0000,0000,,you've continued to send reports \Nto the royal capital, right?
+Dialogue: 0,0:05:39.93,0:05:44.10,main,Teltina,0000,0000,0000,,Design documents for magic tools \Nto make the lives of the people easier,
+Dialogue: 0,0:05:44.10,0:05:48.44,main,Teltina,0000,0000,0000,,reports on what magic compounds \Nare dangerous when combined...
+Dialogue: 0,0:05:49.51,0:05:53.50,main,Teltina,0000,0000,0000,,Your passion for using magic \Nfor the sake of the public,
+Dialogue: 0,0:05:54.00,0:05:58.25,main,Teltina,0000,0000,0000,,and your determination to reclaim the\N Royal Scepter position came through clearly.
+Dialogue: 0,0:05:58.97,0:06:02.04,main,Teltina,0000,0000,0000,,Which is why I've wanted to \Nmeet you for a long time.
+Dialogue: 0,0:06:02.04,0:06:06.55,main,Yihdra,0000,0000,0000,,I never would've imagined \Nyou were reading those reports.
+Dialogue: 0,0:06:09.40,0:06:12.70,main,Teltina,0000,0000,0000,,Even then, I had my doubts \Nabout us being the same age.
+Dialogue: 0,0:06:14.06,0:06:16.23,main,Togo,0000,0000,0000,,Gather them up and connect them all...
+Dialogue: 0,0:06:16.23,0:06:18.19,main,Togo,0000,0000,0000,,Hey, Teltina!
+Dialogue: 0,0:06:18.19,0:06:20.23,main,Teltina,0000,0000,0000,,Oh, Mister Red.
+Dialogue: 0,0:06:20.23,0:06:21.83,main,Teltina,0000,0000,0000,,Are you heading to the bath?
+Dialogue: 0,0:06:21.83,0:06:24.57,main,Togo,0000,0000,0000,,Yeah! Worked up quite a sweat, after all.
+Dialogue: 0,0:06:25.68,0:06:28.66,flashback,Yihdra,0000,0000,0000,,I'm going to wait a bit before going back.
+Dialogue: 0,0:06:29.31,0:06:31.45,main,Teltina,0000,0000,0000,,You'll have plenty of privacy \Nif you head there right now!
+Dialogue: 0,0:06:31.45,0:06:33.46,main,Togo,0000,0000,0000,,Seriously?! Talk about lucky!
+Dialogue: 0,0:06:33.88,0:06:36.63,main,Teltina,0000,0000,0000,,Good work on your practice today.
+Dialogue: 0,0:06:36.63,0:06:40.38,main,Teltina,0000,0000,0000,,It's incredible that you're able to \Nfight so well without any mana!
+Dialogue: 0,0:06:40.38,0:06:43.23,main,Togo,0000,0000,0000,,I'm just glad it looks like \Nit's gonna work out.
+Dialogue: 0,0:06:43.23,0:06:44.84,main,Togo,0000,0000,0000,,All right! Bathtime!
+Dialogue: 0,0:06:44.84,0:06:46.52,main,Teltina,0000,0000,0000,,Let's work hard again tomorrow.
+Dialogue: 0,0:06:46.52,0:06:47.35,main,Togo,0000,0000,0000,,You bet!
+Dialogue: 0,0:06:48.52,0:06:49.92,main,Togo,0000,0000,0000,,Hey, Teltina.
+Dialogue: 0,0:06:49.92,0:06:53.48,main,Togo,0000,0000,0000,,For tomorrow's plan... are you \Nreally gonna join us at the manor?
+Dialogue: 0,0:06:53.88,0:06:57.63,main,Teltina,0000,0000,0000,,Yes. I have a job that only I can do.
+Dialogue: 0,0:06:58.14,0:07:01.61,main,Togo,0000,0000,0000,,We're up against this guy's \Ndangerous Privilege Spell...
+Dialogue: 0,0:07:01.97,0:07:03.95,main,Togo,0000,0000,0000,,What's your reason \Nfor joining us for the battle?
+Dialogue: 0,0:07:04.99,0:07:08.62,main,Teltina,0000,0000,0000,,You told us about your \Nbackground before, remember?
+Dialogue: 0,0:07:08.62,0:07:15.20,main,Teltina,0000,0000,0000,,How you fought that enemy leader alone, \Nand ended up in our world...
+Dialogue: 0,0:07:16.13,0:07:20.94,main,Teltina,0000,0000,0000,,Why did you fight by yourself? \NConsidering you're a warrior of bonds...
+Dialogue: 0,0:07:21.84,0:07:24.25,main,Teltina,0000,0000,0000,,You knew the worst outcome was likely,
+Dialogue: 0,0:07:24.25,0:07:28.05,main,Teltina,0000,0000,0000,,and fought alone to avoid anyone else \Npaying that price, right?
+Dialogue: 0,0:07:28.90,0:07:34.87,main,Teltina,0000,0000,0000,,A willingness to sacrifice yourself \Nto protect other people...
+Dialogue: 0,0:07:35.37,0:07:37.27,main,Teltina,0000,0000,0000,,I would think you'd understand.
+Dialogue: 0,0:07:37.27,0:07:39.70,main,Togo,0000,0000,0000,,No... I just...
+Dialogue: 0,0:07:40.32,0:07:43.60,main,Togo,0000,0000,0000,,I definitely wasn't planning on dying!
+Dialogue: 0,0:07:43.60,0:07:46.33,main,Teltina,0000,0000,0000,,I know. And neither am I.
+Dialogue: 0,0:07:47.20,0:07:52.62,main,Teltina,0000,0000,0000,,I have no intention of dying on this journey.
+Dialogue: 0,0:07:52.62,0:07:53.58,main,Teltina,0000,0000,0000,,And so...
+Dialogue: 0,0:07:54.90,0:07:59.58,main,Teltina,0000,0000,0000,,Please, protect me and my home, \Nmister hero-from-another-world!
+Dialogue: 0,0:08:01.53,0:08:03.21,main,Togo,0000,0000,0000,,Yeah! You bet!
+Dialogue: 0,0:08:03.21,0:08:04.72,main,Togo,0000,0000,0000,,I'm gonna get going!
+Dialogue: 0,0:08:07.48,0:08:09.87,main,Togo,0000,0000,0000,,Private bath!
+Dialogue: 0,0:08:14.76,0:08:16.42,italics,Kizuna Brace,0000,0000,0000,,Very bad!
+Dialogue: 0,0:08:20.42,0:08:22.31,main,Lowji,0000,0000,0000,,Asagaki Togo...
+Dialogue: 0,0:08:22.66,0:08:25.62,italics,Lowji,0000,0000,0000,,He was so familiar with Princess Teltina.
+Dialogue: 0,0:08:25.62,0:08:28.51,italics,Lowji,0000,0000,0000,,That smile that she's \Nnever shared with me...
+Dialogue: 0,0:08:28.51,0:08:30.28,italics,Lowji,0000,0000,0000,,What is he?!
+Dialogue: 0,0:08:31.28,0:08:35.02,italics,Lowji,0000,0000,0000,,Princess Teltina, don't turn to anyone else.
+Dialogue: 0,0:08:36.25,0:08:38.53,italics,Lowji,0000,0000,0000,,Princess Teltina. Princess Teltina.
+Dialogue: 0,0:08:40.13,0:08:42.76,italics,Lowji,0000,0000,0000,,The role of defending Princess Teltina...
+Dialogue: 0,0:08:43.09,0:08:46.95,italics,Lowji,0000,0000,0000,,The only Hero... should be me.
+Dialogue: 0,0:08:49.20,0:08:53.80,sign_TimesNewRoman,Sign,0000,0000,0000,,{\c&H7C31E9&\3c&HFFFFFF&\shad0\blur1\bord3\fs15\fad(1603,1)\an8\pos(321.143,72.429)}Manor of Loulugart, Lord of Akalina
+Dialogue: 0,0:08:52.40,0:08:56.44,main,Teltina,0000,0000,0000,,We're counting on you, Lowji. Mister Red.
+Dialogue: 0,0:08:56.89,0:09:00.35,main,Loulugart,0000,0000,0000,,And here you are again, \Nhaving learned nothing.
+Dialogue: 0,0:09:01.73,0:09:04.74,main,Togo,0000,0000,0000,,Except we've got a plan \Nfor how to beat you, this time!
+Dialogue: 0,0:09:05.57,0:09:06.86,main,Togo,0000,0000,0000,,Let's do this!
+Dialogue: 0,0:09:07.37,0:09:08.78,main,Togo,0000,0000,0000,,Bond Plate,
+Dialogue: 0,0:09:08.78,0:09:10.01,main,Togo,0000,0000,0000,,Go!
+Dialogue: 0,0:09:13.45,0:09:14.78,main,Lowji,0000,0000,0000,,Is something wrong?
+Dialogue: 0,0:09:14.78,0:09:18.64,main,Togo,0000,0000,0000,,Crap! I must've lost my Bond Plate!
+Dialogue: 0,0:09:18.64,0:09:20.00,main,Togo,0000,0000,0000,,This is bad!
+Dialogue: 0,0:09:20.00,0:09:21.97,main,Togo,0000,0000,0000,,I can't transform without—
+Dialogue: 0,0:09:23.08,0:09:26.65,main,Monster,0000,0000,0000,,Do not cause a ruckus in the lord's manor!
+Dialogue: 0,0:09:30.07,0:09:31.10,main,Yihdra,0000,0000,0000,,Red?!
+Dialogue: 0,0:09:34.97,0:09:37.08,main,Yihdra,0000,0000,0000,,Wait here, Princess Teltina!
+Dialogue: 0,0:09:37.64,0:09:38.85,main,Teltina,0000,0000,0000,,Miss Yihdra!
+Dialogue: 0,0:09:40.74,0:09:43.52,main,Monster,0000,0000,0000,,Do not defy the lord!
+Dialogue: 0,0:09:43.52,0:09:45.25,main,Monster,0000,0000,0000,,Do not defy.
+Dialogue: 0,0:09:45.25,0:09:47.52,main,Monster,0000,0000,0000,,Do not defy.
+Dialogue: 0,0:09:47.95,0:09:54.99,italics,Lowji,0000,0000,0000,,My world has no need for you or your bonds.
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HF0E6BC&\pos(57,83)}First Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\pos(177,80)\shad0\c&H418ED3&}Second Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HBEC6F7&\pos(325,77)}Third Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HCDCE78&\pos(53,215)}Fourth Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HABFFF7&\pos(188,212)}Fifth Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&HF5D7C9&\pos(323,200)}Sixth Holy Sword
+Dialogue: 0,0:09:54.99,0:10:00.00,sign_TimesNewRoman,Eyecatch 1,0000,0000,0000,,{\an7\fs8\3c&H7C645B&\shad0\c&H86F9BC&\pos(468,195)}Seventh Holy Sword
+Dialogue: 0,0:09:55.07,0:10:00.00,sign_Arial,Eyecatch 1,0000,0000,0000,,{\fs8\an7\3c&H3A2619&\shad0\bord4\fad(1025,1)\pos(452,126)}The legendary divine treasure said\N to have been wielded by the Hero who\Nsealed away the Demon Queen long ago.\NThe seven spirit stones embedded in\N the sword's guard contain the sealed souls\N of great spirits.
+Dialogue: 0,0:09:56.74,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 BotRM,0000,0000,0000,,{\an1\i1\c&H7B0404&\3c&HE0C8BC&\shad0\fs19\bord3\blur4\fsp2\pos(373,285)\fad(603,1)}Lustnoir
+Dialogue: 0,0:09:56.78,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 TopR,0000,0000,0000,,{\an1\i1\c&H55C6FF&\3c&HA79387&\shad0\fs19\bord3\blur4\pos(345,142.572)\fad(603,1)}Envyndine
+Dialogue: 0,0:09:56.83,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 BotL,0000,0000,0000,,{\an1\i1\c&H386898&\3c&HFFFFFF&\shad0\fs19\bord3\blur4\pos(100,285)\fad(603,1)}Slothgnome
+Dialogue: 0,0:09:57.03,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 BotLM,0000,0000,0000,,{\an1\i1\c&H13FF66&\3c&HFFFFFF&\shad0\fs19\bord3\blur4\pos(226,267)\fsp1\fad(603,1)}Glutsylph
+Dialogue: 0,0:09:57.16,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 TopM,0000,0000,0000,,{\an1\i1\c&H418ED3&\3c&H3062C6&\shad0\fs19\bord3\blur4\pos(225,143.572)\fsp2\fad(603,1)}Dragwrath
+Dialogue: 0,0:09:57.20,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 BotR,0000,0000,0000,,{\an1\i1\c&H49C49C&\3c&H5E5571&\shad0\fs19\bord3\blur4\fsp2\pos(505,279)\fad(603,1)}Solpride
+Dialogue: 0,0:09:57.53,0:10:00.00,sign_TimesNewRoman,Eyecatch 1 TopL,0000,0000,0000,,{\an1\i1\c&HCB7948&\3c&HF4ADB3&\shad0\fs19\bord3\blur4\fsp1\pos(105,125.572)\fad(603,1)}Ungreed
+Dialogue: 0,0:10:02.00,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H856E4B&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(451.8,190)}Birthday
+Dialogue: 0,0:10:02.29,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HAC735F&\fs13\fad(1151,1)\blur2\an4\pos(500.8,206.4)}September 16th
+Dialogue: 0,0:10:02.33,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H856E4B&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(441.4,226.6)}Special Skills
+Dialogue: 0,0:10:02.58,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HAC735F&\fs8\fad(1151,1)\blur2\an7\fscx75\pos(538.6,238.2)}Cooking,\Ntalking to animals
+Dialogue: 0,0:10:02.66,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H856E4B&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(438.6,264.2)}Hobbies
+Dialogue: 0,0:10:02.71,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HAC735F&\fs8\fad(1151,1)\blur2\an7\pos(496.4,264.6)}Weapon maintenance,\N gazing at Princess Teltina
+Dialogue: 0,0:10:02.96,0:10:05.00,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HB44030&\fs15\fad(305,1)\blur2\pos(483,153)\fsp6}Lowji Mist
+Dialogue: 0,0:10:05.94,0:10:11.03,sign_TimesNewRoman,Sign,0000,0000,0000,,{\i1\an1\fs10\c&HE6E0DF&\bord2\fad(351,522)\fsp.4\pos(343.143,284.571)}The Bond-Severing Blade
+Dialogue: 0,0:10:09.19,0:10:12.63,flashback,Tenri,0000,0000,0000,,Bonds are a bit like blades, Red.
+Dialogue: 0,0:10:13.90,0:10:20.15,flashback,Tenri,0000,0000,0000,,They can be very useful... but if you're \Nnot careful, they can hurt other people.
+Dialogue: 0,0:10:20.15,0:10:23.21,flashback,Tenri,0000,0000,0000,,And too many can mean difficulty using them.
+Dialogue: 0,0:10:23.21,0:10:25.54,flashback,Tenri,0000,0000,0000,,Left untended, they rust, and fall apart.
+Dialogue: 0,0:10:26.09,0:10:31.80,flashback,Tenri,0000,0000,0000,,And once you have them, \Nyou become afraid of letting them go.
+Dialogue: 0,0:10:34.25,0:10:38.23,flashback,Tenri,0000,0000,0000,,That's why you're always shouting \Nabout forging more bonds, right?
+Dialogue: 0,0:10:38.78,0:10:43.87,flashback,Tenri,0000,0000,0000,,You yearn for them more than anyone else... \Nbecause you hate being lonely.
+Dialogue: 0,0:10:46.01,0:10:51.09,flashback italics,Togo,0000,0000,0000,,You're always saying stuff that makes it \Nsound like you've seen right through me.
+Dialogue: 0,0:10:51.66,0:10:52.87,flashback italics,Togo,0000,0000,0000,,Silv—
+Dialogue: 0,0:10:56.75,0:10:59.05,main,Yihdra,0000,0000,0000,,Looks like you're finally awake.
+Dialogue: 0,0:10:59.59,0:11:02.08,main,Togo,0000,0000,0000,,D-Did you save me, Yihdra?
+Dialogue: 0,0:11:02.08,0:11:03.39,main,Togo,0000,0000,0000,,Thanks!
+Dialogue: 0,0:11:06.16,0:11:09.52,main,Togo,0000,0000,0000,,Yihdra? Is there something over there?
+Dialogue: 0,0:11:10.10,0:11:12.63,main,Yihdra,0000,0000,0000,,No... it's just...
+Dialogue: 0,0:11:13.38,0:11:19.25,main,Yihdra,0000,0000,0000,,I was able to heal your body with magic, \Nbut couldn't restart your breathing, so...
+Dialogue: 0,0:11:20.84,0:11:24.26,main,Togo,0000,0000,0000,,Well, more importantly, \Nwhat happened with Lowji and Teltina?
+Dialogue: 0,0:11:24.26,0:11:27.77,main,Yihdra,0000,0000,0000,,What do you mean, more importantly? \NIt was my first time, you realize?!
+Dialogue: 0,0:11:27.77,0:11:31.21,main,Togo,0000,0000,0000,,What do you mean? \NYou've saved me a bunch before, Yihdra!
+Dialogue: 0,0:11:31.21,0:11:34.30,main,Yihdra,0000,0000,0000,,Not what I was talking about!
+Dialogue: 0,0:11:34.30,0:11:35.55,main,Teltina,0000,0000,0000,,Lowji!
+Dialogue: 0,0:11:36.33,0:11:37.43,main,Lowji,0000,0000,0000,,Princess Teltina!
+Dialogue: 0,0:11:37.74,0:11:39.38,main,Teltina,0000,0000,0000,,The plan has failed.
+Dialogue: 0,0:11:39.38,0:11:42.20,main,Teltina,0000,0000,0000,,We should flee and regroup \Nwith Miss Yihdra and Mister Red!
+Dialogue: 0,0:11:42.78,0:11:44.21,main,Lowji,0000,0000,0000,,It's not a problem...
+Dialogue: 0,0:11:46.21,0:11:48.65,main,Lowji,0000,0000,0000,,Because I am your Hero.
+Dialogue: 0,0:11:52.07,0:11:53.63,main,Lowji,0000,0000,0000,,Fourth Holy Sword,
+Dialogue: 0,0:11:56.24,0:11:57.87,main,Lowji,0000,0000,0000,,Slothgnome!
+Dialogue: 1,0:11:57.68,0:12:00.45,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\pos(320,75.429)\i1\c&H386898&\3c&HFFFFFF&\shad0\fad(200,1)}Fourth Holy Sword
+Dialogue: 0,0:11:57.68,0:12:00.45,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\pos(320,75.429)\i1\c&H386898&\3c&HE6F735&\shad2\4c&HE6F735&\bord3\blur4\fad(200,1)}Fourth Holy Sword
+Dialogue: 1,0:11:58.26,0:12:00.45,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an2\i1\c&H386898&\3c&HFFFFFF&\shad0\pos(328,192.572)\fs40\fsp6}Slothgnome
+Dialogue: 0,0:11:58.26,0:12:00.45,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an2\i1\c&H386898&\3c&HE6F735&\shad2\4c&HE6F735&\bord3\blur4\pos(328,192.572)\fs40\fsp6}Slothgnome
+Dialogue: 0,0:12:04.58,0:12:06.19,main,Lowji,0000,0000,0000,,Fifth Holy Sword,
+Dialogue: 0,0:12:08.34,0:12:09.74,main,Lowji,0000,0000,0000,,Glutsylph!
+Dialogue: 1,0:12:09.56,0:12:11.79,main,Sign,0000,0000,0000,,{\an8\i1\c&H43C2FF&\3c&HFFFFFF&\shad0\fad(200,1)\pos(317.143,68.572)}Fifth Holy Sword
+Dialogue: 0,0:12:09.56,0:12:11.79,main,Sign,0000,0000,0000,,{\an8\i1\c&H43C2FF&\3c&HA79387&\shad0\fad(200,1)\pos(317.143,68.572)\bord3\blur4}Fifth Holy Sword
+Dialogue: 1,0:12:09.56,0:12:11.79,main,Sign,0000,0000,0000,,{\an2\i1\c&H13FF66&\3c&HFFFFFF&\shad0\pos(328,192.572)\fs40\fsp6}Glutsylph
+Dialogue: 0,0:12:09.56,0:12:11.79,main,Sign,0000,0000,0000,,{\an2\i1\c&H13FF66&\3c&HA79387&\shad0\pos(328,192.572)\fs40\fsp6\bord3\blur4}Glutsylph
+Dialogue: 0,0:12:16.59,0:12:18.00,main,Lowji,0000,0000,0000,,Third Holy Sword,
+Dialogue: 0,0:12:19.94,0:12:21.37,main,Lowji,0000,0000,0000,,Envyndine.
+Dialogue: 1,0:12:21.08,0:12:23.81,main,Sign,0000,0000,0000,,{\an8\i1\c&H8255FF&\3c&HFFFFFF&\shad0\fad(200,1)\pos(316,66.286)}Third Holy Sword
+Dialogue: 0,0:12:21.08,0:12:23.81,main,Sign,0000,0000,0000,,{\an8\i1\c&H8255FF&\3c&HFFFFFF&\shad0\fad(200,1)\pos(316,66.286)\3c&HA79387&\shad0\bord3\blur4}Third Holy Sword
+Dialogue: 1,0:12:21.55,0:12:23.81,main,Sign,0000,0000,0000,,{\an2\i1\c&H55C6FF&\3c&HFFFFFF&\shad0\pos(328,192.572)\fs40\fsp6}En{\c&H50D7FF&}vyndine
+Dialogue: 0,0:12:21.55,0:12:23.81,main,Sign,0000,0000,0000,,{\an2\i1\c&H55C6FF&\3c&HA79387&\shad0\pos(328,192.572)\fs40\fsp6\bord3\blur4}Envyndine
+Dialogue: 0,0:12:33.66,0:12:35.39,italics,Teltina,0000,0000,0000,,Lowji's impressive as ever.
+Dialogue: 0,0:12:35.39,0:12:38.57,italics,Teltina,0000,0000,0000,,By using the Royal Holy Sword's \Ndifferent configurations,
+Dialogue: 0,0:12:38.57,0:12:41.31,italics,Teltina,0000,0000,0000,,he's been able to defend from \Nthe blind-spot attacks.
+Dialogue: 0,0:12:42.58,0:12:44.40,main,Loulugart,0000,0000,0000,,I see.
+Dialogue: 0,0:12:45.48,0:12:48.28,main,Loulugart,0000,0000,0000,,That's the famous Holy Sword \Nof the Royal Family.
+Dialogue: 0,0:12:48.28,0:12:49.87,main,Loulugart,0000,0000,0000,,In which case...
+Dialogue: 0,0:12:49.87,0:12:54.84,main,Loulugart,0000,0000,0000,,You must be the Hero chosen by that blade \Nfor the first time in a millennium.
+Dialogue: 0,0:12:55.23,0:12:58.23,flashback,Teltina,0000,0000,0000,,Mister Lowji Mist, correct?
+Dialogue: 0,0:12:59.61,0:13:02.99,flashback,Teltina,0000,0000,0000,,The rumors say that you're an incredible \Nadventurer, despite your lack of mana.
+Dialogue: 0,0:13:03.91,0:13:06.31,sign_TimesNewRoman,Sign,0000,0000,0000,,{\c&HFFFFFF&\3c&HE6B074&\shad0\fs15\pos(340,159)\fade(700,700)}years ago
+Dialogue: 0,0:13:04.57,0:13:07.62,flashback,Teltina,0000,0000,0000,,Would you like to serve as a Hero?
+Dialogue: 0,0:13:08.03,0:13:12.72,flashback,Teltina,0000,0000,0000,,You are worthy of wielding the Holy Sword \Nthat would designate you as such.
+Dialogue: 0,0:13:12.72,0:13:18.57,flashback,Lowji,0000,0000,0000,,I don't even have mana. I doubt I have \Nwhat it takes to be such a big deal.
+Dialogue: 0,0:13:19.00,0:13:22.91,flashback,Teltina,0000,0000,0000,,If anything, a lack of mana \Nis a sign that you do.
+Dialogue: 0,0:13:23.67,0:13:28.41,flashback,Teltina,0000,0000,0000,,A divine treasure that was created \Nby fusing together seven elemental spirits...
+Dialogue: 0,0:13:28.96,0:13:30.54,flashback,Teltina,0000,0000,0000,,The Royal Holy Sword.
+Dialogue: 0,0:13:30.98,0:13:38.25,flashback,Teltina,0000,0000,0000,,One of its forms absorbs mana in order \Nto offset the vast amount of mana it expends.
+Dialogue: 0,0:13:38.99,0:13:43.93,flashback,Teltina,0000,0000,0000,,Even the most rugged warriors find \Nthemselves unconscious after touching it,
+Dialogue: 0,0:13:43.93,0:13:45.70,flashback,Teltina,0000,0000,0000,,having been drained of their mana.
+Dialogue: 0,0:13:47.24,0:13:52.07,flashback,Lowji,0000,0000,0000,,Then you're saying that, \Nironically, my lack of mana
+Dialogue: 0,0:13:52.07,0:13:55.40,flashback,Lowji,0000,0000,0000,,makes me a candidate to wield this sword.
+Dialogue: 0,0:13:55.40,0:13:56.82,flashback,Teltina,0000,0000,0000,,That being the case...
+Dialogue: 0,0:13:56.82,0:14:00.21,flashback,Teltina,0000,0000,0000,,Would you like to help me save the world?
+Dialogue: 0,0:14:01.09,0:14:02.78,flashback,Lowji,0000,0000,0000,,A Hero? Why?
+Dialogue: 0,0:14:02.78,0:14:05.29,flashback,Lowji,0000,0000,0000,,The people who found \Nmy lack of mana unsettling...
+Dialogue: 0,0:14:05.29,0:14:09.43,flashback,Lowji,0000,0000,0000,,after the way they shunned me, \Nand cast me out...
+Dialogue: 0,0:14:09.43,0:14:12.03,flashback,Lowji,0000,0000,0000,,Why should I save them?
+Dialogue: 0,0:14:13.44,0:14:16.71,flashback,Lowji,0000,0000,0000,,I don't need anyone else. Only me.
+Dialogue: 0,0:14:19.70,0:14:25.55,flashback,Teltina,0000,0000,0000,,Considering the life you've lived, \Nit makes sense that you would feel this way.
+Dialogue: 0,0:14:25.55,0:14:31.02,flashback,Teltina,0000,0000,0000,,But you only felt rejected because \Nyou wanted someone to accept you, right?
+Dialogue: 0,0:14:32.15,0:14:36.32,flashback,Teltina,0000,0000,0000,,The reason you were upset to be cast out... \Nis because you wanted to join others.
+Dialogue: 0,0:14:36.32,0:14:38.08,flashback,Lowji,0000,0000,0000,,No! I—
+Dialogue: 0,0:14:38.91,0:14:40.93,flashback,Teltina,0000,0000,0000,,Please, be honest.
+Dialogue: 0,0:14:41.29,0:14:46.78,flashback,Teltina,0000,0000,0000,,If you're willing to be honest, \NI will stay with you forever.
+Dialogue: 0,0:14:47.28,0:14:51.47,flashback,Teltina,0000,0000,0000,,Your hatred towards the world... \Nthe loneliness that's frozen your heart...
+Dialogue: 0,0:14:51.47,0:14:56.00,flashback,Teltina,0000,0000,0000,,I will accept all of the truths \Nthat you're willing to share.
+Dialogue: 0,0:14:57.72,0:15:01.65,flashback,Teltina,0000,0000,0000,,So, please, Lowji... be my Hero.
+Dialogue: 0,0:15:03.71,0:15:05.55,main,Lowji,0000,0000,0000,,For the sake of Princess Teltina
+Dialogue: 0,0:15:05.55,0:15:08.44,main,Lowji,0000,0000,0000,,who saved me from that pitch black, \Nfreezing loneliness...
+Dialogue: 0,0:15:10.35,0:15:13.77,main,Lowji,0000,0000,0000,,I will hunt down every last mana seed!
+Dialogue: 0,0:15:14.14,0:15:17.44,main,Lowji,0000,0000,0000,,Second Holy Sword, Dragwrath!
+Dialogue: 0,0:15:27.91,0:15:30.84,main,Loulugart,0000,0000,0000,,Such a courageous struggle!
+Dialogue: 0,0:15:30.84,0:15:34.85,main,Loulugart,0000,0000,0000,,And yet, you've left your \Nprecious princess undefended.
+Dialogue: 0,0:15:35.44,0:15:36.29,main,Lowji,0000,0000,0000,,Princess Teltina!
+Dialogue: 0,0:15:45.09,0:15:46.13,main,Teltina,0000,0000,0000,,Lowji!
+Dialogue: 0,0:15:46.13,0:15:49.36,main,Loulugart,0000,0000,0000,,You may be very strong, yourself...
+Dialogue: 0,0:15:49.36,0:15:51.79,main,Loulugart,0000,0000,0000,,As a Hero should be.
+Dialogue: 0,0:15:51.79,0:15:56.73,main,Loulugart,0000,0000,0000,,And yet, you do not seem accustomed \Nto fighting in the defense of others.
+Dialogue: 0,0:15:56.73,0:16:01.75,main,Loulugart,0000,0000,0000,,The price of disturbing my heart's order \Nwill cost you dearly, Great Hero.
+Dialogue: 0,0:16:04.73,0:16:09.51,main,Lowji,0000,0000,0000,,Princess Teltina... I'll create an opening...
+Dialogue: 0,0:16:09.51,0:16:11.57,main,Lowji,0000,0000,0000,,Please, flee this—
+Dialogue: 0,0:16:11.93,0:16:13.32,main,Teltina,0000,0000,0000,,It's all right.
+Dialogue: 0,0:16:13.95,0:16:16.16,main,Teltina,0000,0000,0000,,Our comrades will come.
+Dialogue: 0,0:16:22.65,0:16:24.44,main,Togo,0000,0000,0000,,Sorry about the wait, you two!
+Dialogue: 0,0:16:24.44,0:16:26.37,main,Lowji,0000,0000,0000,,Asagaki Togo...
+Dialogue: 0,0:16:27.33,0:16:30.53,main,Yihdra,0000,0000,0000,,Block out the moonlight, Dark Spirit Cloak.
+Dialogue: 0,0:16:31.05,0:16:32.90,main,Yihdra,0000,0000,0000,,Over Shade!
+Dialogue: 0,0:16:36.41,0:16:39.12,main,Yihdra,0000,0000,0000,,I've thrown up a barrier \Nthat can block out mana!
+Dialogue: 0,0:16:39.12,0:16:41.35,main,Yihdra,0000,0000,0000,,It won't last long, but...
+Dialogue: 0,0:16:41.35,0:16:43.61,main,Lowji,0000,0000,0000,,Don't waste healing magic on me!
+Dialogue: 0,0:16:43.61,0:16:46.70,main,Lowji,0000,0000,0000,,Get Princess Teltina to safety!
+Dialogue: 0,0:16:47.09,0:16:48.70,main,Togo,0000,0000,0000,,Don't overdo it, Lowji!
+Dialogue: 0,0:16:49.68,0:16:52.43,main,Lowji,0000,0000,0000,,Unhand me! I will not accept your help!
+Dialogue: 0,0:16:53.51,0:16:54.93,main,Togo,0000,0000,0000,,You dropped something.
+Dialogue: 0,0:16:58.19,0:17:00.29,main,Togo,0000,0000,0000,,Wait, this is...
+Dialogue: 0,0:17:00.29,0:17:01.59,main,Togo,0000,0000,0000,,My Bond Plate!
+Dialogue: 0,0:17:01.59,0:17:03.29,main,Yihdra,0000,0000,0000,,Red's transformation item?
+Dialogue: 0,0:17:03.65,0:17:04.98,main,Yihdra,0000,0000,0000,,Why did you have that?!
+Dialogue: 0,0:17:05.54,0:17:07.12,main,Lowji,0000,0000,0000,,I...
+Dialogue: 0,0:17:07.12,0:17:08.51,main,Teltina,0000,0000,0000,,Lowji...
+Dialogue: 0,0:17:09.89,0:17:11.28,main,Yihdra,0000,0000,0000,,Wait, did you...
+Dialogue: 0,0:17:15.00,0:17:17.73,main,Yihdra,0000,0000,0000,,Try to transform into Kizuna Red?!
+Dialogue: 0,0:17:18.82,0:17:19.85,main,Lowji,0000,0000,0000,,What?
+Dialogue: 0,0:17:19.85,0:17:20.90,main,Lowji,0000,0000,0000,,No, I—
+Dialogue: 0,0:17:20.90,0:17:25.22,main,Togo,0000,0000,0000,,Nah, I get it! No man can \Nresist the call of transforming!
+Dialogue: 0,0:17:25.22,0:17:27.78,top,Togo,0000,0000,0000,,Heck, after I first transformed,
+Dialogue: 0,0:17:27.78,0:17:31.29,top,Togo,0000,0000,0000,,I was so excited it felt like \Nmy head was gonna explode!
+Dialogue: 0,0:17:28.37,0:17:29.63,main,Teltina,0000,0000,0000,,Lowji.
+Dialogue: 0,0:17:30.45,0:17:32.31,main,Teltina,0000,0000,0000,,Be honest.
+Dialogue: 0,0:17:31.29,0:17:33.35,top,Togo,0000,0000,0000,,Couldn't get a wink of sleep that night...
+Dialogue: 0,0:17:33.35,0:17:35.47,main,Lowji,0000,0000,0000,,I was afraid...
+Dialogue: 0,0:17:35.47,0:17:36.35,top,Togo,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:35.47,0:17:40.05,main,Lowji,0000,0000,0000,,I feared that he would \Ntake my position as Hero.
+Dialogue: 0,0:17:40.45,0:17:43.31,main,Teltina,0000,0000,0000,,That he would take it from you?
+Dialogue: 0,0:17:44.09,0:17:47.96,main,Lowji,0000,0000,0000,,He's a brave warrior from another world, \Nwith passionate bonds...
+Dialogue: 0,0:17:48.52,0:17:54.92,main,Lowji,0000,0000,0000,,And like me, he's a human with no mana, \Nwith the potential to wield the Holy Sword...
+Dialogue: 0,0:17:55.82,0:17:58.31,main,Lowji,0000,0000,0000,,So, I tried to eliminate him!
+Dialogue: 0,0:17:58.31,0:18:03.95,main,Lowji,0000,0000,0000,,So that my place beside you... the only \Nplace I belong... wouldn't be taken!
+Dialogue: 0,0:18:06.22,0:18:08.28,main,Teltina,0000,0000,0000,,Listen to me, Lowji.
+Dialogue: 0,0:18:08.90,0:18:11.33,main,Teltina,0000,0000,0000,,I am the same as you.
+Dialogue: 0,0:18:12.82,0:18:16.06,main,Yihdra,0000,0000,0000,,Excuse me, but is this story gonna take long?
+Dialogue: 0,0:18:16.06,0:18:18.73,main,Yihdra,0000,0000,0000,,The barrier's not gonna \Nlast much longer!
+Dialogue: 0,0:18:18.73,0:18:22.50,main,Yihdra,0000,0000,0000,,Without knowing who was \Ninvolved in the mana seeds,
+Dialogue: 0,0:18:23.06,0:18:25.67,main,Yihdra,0000,0000,0000,,I couldn't risk turning to \Nthe rest of the royal family,
+Dialogue: 0,0:18:25.67,0:18:30.10,main,Yihdra,0000,0000,0000,,and my low standing meant that \NI did not have a knight to serve me.
+Dialogue: 0,0:18:31.27,0:18:35.01,main,Yihdra,0000,0000,0000,,But I still had a reason \Nfor wanting to save the world.
+Dialogue: 0,0:18:35.57,0:18:38.34,main,Yihdra,0000,0000,0000,,A duty that I needed to fulfill.
+Dialogue: 0,0:18:39.41,0:18:45.65,main,Yihdra,0000,0000,0000,,And after desperate searching... \NI found my only ally.
+Dialogue: 0,0:18:46.75,0:18:48.35,main,Yihdra,0000,0000,0000,,That was you.
+Dialogue: 0,0:18:48.88,0:18:52.84,main,Yihdra,0000,0000,0000,,It doesn't matter if Mister Red \Nhas the potential to be a Hero.
+Dialogue: 0,0:18:52.84,0:18:58.33,main,Yihdra,0000,0000,0000,,My Hero is you, and you alone... \Nthe first person to take my hand.
+Dialogue: 0,0:18:59.11,0:19:00.74,main,Yihdra,0000,0000,0000,,So please, Lowji,
+Dialogue: 0,0:19:00.74,0:19:05.63,main,Yihdra,0000,0000,0000,,don't worry about something as sad \Nas me abandoning you for someone else.
+Dialogue: 0,0:19:08.06,0:19:12.49,main,Togo,0000,0000,0000,,There's something a friend of mine once said: \Nbonds are like a blade.
+Dialogue: 0,0:19:13.96,0:19:15.79,main,Togo,0000,0000,0000,,They can be handy to have,
+Dialogue: 0,0:19:15.79,0:19:18.93,main,Togo,0000,0000,0000,,but they can hurt people,\Nand you can end up afraid of letting them go.
+Dialogue: 0,0:19:19.41,0:19:20.70,main,Togo,0000,0000,0000,,Or something like that!
+Dialogue: 0,0:19:21.54,0:19:24.75,main,Togo,0000,0000,0000,,But if you test swords against each other,
+Dialogue: 0,0:19:24.75,0:19:28.59,main,Togo,0000,0000,0000,,those swords can become even stronger \Nand harder to break!
+Dialogue: 0,0:19:30.62,0:19:34.88,main,Togo,0000,0000,0000,,How about it, Lowji?! \NWanna forge a bond with me now?
+Dialogue: 0,0:19:34.88,0:19:36.65,main,Lowji,0000,0000,0000,,What? Never.
+Dialogue: 0,0:19:38.37,0:19:42.68,main,Lowji,0000,0000,0000,,I'm not sure how to put it... but I feel \Nfundamentally incompatible with you.
+Dialogue: 0,0:19:42.68,0:19:43.86,main,Togo,0000,0000,0000,,How come?!
+Dialogue: 0,0:19:44.21,0:19:46.16,main,Lowji,0000,0000,0000,,Your face, for one thing.
+Dialogue: 0,0:19:46.72,0:19:49.46,main,Lowji,0000,0000,0000,,That face of yours, \Nlike that of a typical hot-blooded Hero,
+Dialogue: 0,0:19:49.46,0:19:53.55,main,Lowji,0000,0000,0000,,obnoxious enough to burn the eyes... \NIt disgusts me!
+Dialogue: 0,0:19:55.63,0:19:58.26,main,Lowji,0000,0000,0000,,So face the other way as you fight!
+Dialogue: 0,0:20:00.13,0:20:03.22,main,Togo,0000,0000,0000,,Pretty stubborn, but I like it!
+Dialogue: 0,0:20:03.61,0:20:05.16,main,Togo,0000,0000,0000,,Bond Plate,
+Dialogue: 0,0:20:05.16,0:20:05.73,main,Togo,0000,0000,0000,,Go!
+Dialogue: 0,0:20:05.73,0:20:06.88,italics,Kizuna Brace,0000,0000,0000,,Spla-turn!
+Dialogue: 0,0:20:09.68,0:20:11.09,main,Togo,0000,0000,0000,,Bond Armor, Change!
+Dialogue: 0,0:20:14.82,0:20:18.49,main,Togo,0000,0000,0000,,Burning brightly, the warrior \Nof feverish friendship!
+Dialogue: 0,0:20:18.95,0:20:20.60,main,Togo,0000,0000,0000,,Kizuna Red!
+Dialogue: 0,0:20:22.22,0:20:23.88,main,Teltina,0000,0000,0000,,It's all right now.
+Dialogue: 0,0:20:24.20,0:20:27.25,main,Teltina,0000,0000,0000,,You held out well, Miss Yihdra!
+Dialogue: 0,0:20:29.21,0:20:32.84,main,Loulugart,0000,0000,0000,,That tiresome barrier is finally gone.
+Dialogue: 0,0:20:33.26,0:20:34.50,main,Loulugart,0000,0000,0000,,Now, then...
+Dialogue: 0,0:20:34.98,0:20:39.13,main,Loulugart,0000,0000,0000,,I will crush you with ultimate order!
+Dialogue: 0,0:20:42.41,0:20:45.56,main,Red,0000,0000,0000,,Come on! Join hands and deny evil!
+Dialogue: 0,0:20:45.56,0:20:47.84,main,Lowji,0000,0000,0000,,I absolutely refuse.
+Dialogue: 0,0:21:02.69,0:21:04.03,main,Kizuna Brace,0000,0000,0000,,Marriage Beam Gun!
+Dialogue: 0,0:21:06.12,0:21:08.07,main,Loulugart,0000,0000,0000,,Impossible!
+Dialogue: 0,0:21:08.07,0:21:11.46,main,Loulugart,0000,0000,0000,,I'm unable to find their \Nblind spots within my magic field?!
+Dialogue: 0,0:21:11.46,0:21:15.09,main,Loulugart,0000,0000,0000,,What is that orderly coordination?!
+Dialogue: 0,0:21:15.09,0:21:17.86,main,Red,0000,0000,0000,,The power of bonds!
+Dialogue: 0,0:21:15.09,0:21:17.86,main,Lowji,0000,0000,0000,,The power of a Hero!
+Dialogue: 0,0:21:21.15,0:21:23.52,main,Red,0000,0000,0000,,Our bond wins!
+Dialogue: 0,0:21:23.52,0:21:25.01,main,Lowji,0000,0000,0000,,We have no such thing.
+Dialogue: 0,0:21:25.38,0:21:27.97,main,Yihdra,0000,0000,0000,,In spite of everything, \Nthey worked great together.
+Dialogue: 0,0:21:28.37,0:21:29.43,main,Red,0000,0000,0000,,Right?!
+Dialogue: 0,0:21:28.37,0:21:29.43,main,Lowji,0000,0000,0000,,No!
+Dialogue: 0,0:21:29.93,0:21:31.19,main,Teltina,0000,0000,0000,,Behind, you two!
+Dialogue: 0,0:21:33.66,0:21:34.56,main,Lowji,0000,0000,0000,,No!
+Dialogue: 0,0:21:34.90,0:21:38.11,main,Lowji,0000,0000,0000,,The mana seed is assimilating \Nthe host and going berserk!
+Dialogue: 0,0:21:40.51,0:21:42.77,main,Yihdra,0000,0000,0000,,How big is that thing gonna get?!
+Dialogue: 0,0:21:42.77,0:21:45.27,main,Red,0000,0000,0000,,Move! We've gotta get out of here!
+Dialogue: 0,0:21:52.20,0:21:53.45,main,Townperson A,0000,0000,0000,,Hey, look!
+Dialogue: 0,0:21:53.83,0:21:54.77,main,Townperson B,0000,0000,0000,,What the—?!
+Dialogue: 0,0:21:56.50,0:22:00.46,main,Yihdra,0000,0000,0000,,Why is it so huge?!
+Dialogue: 0,0:22:02.54,0:22:04.43,main,Grossa,0000,0000,0000,,If it falls...
+Dialogue: 0,0:22:05.83,0:22:07.86,main,Grossa,0000,0000,0000,,Our town will...
+
+ 
